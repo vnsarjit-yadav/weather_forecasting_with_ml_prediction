@@ -1,0 +1,14 @@
+temp,humidity,condition,label
+30.0,70,Clear,Sunny
+25.0,85,Rain,Rainy
+22.0,60,Clouds,Cloudy
+28.0,90,Rain,Rainy
+35.0,40,Clear,Sunny
+24.0,65,Clouds,Cloudy
+27.0,75,Clear,Sunny
+23.0,88,Rain,Rainy
+21.0,55,Clouds,Cloudy
+29.0,68,Clear,Sunny
+22.99,38,Haze,Cloudy
+22.99,38,Haze,Cloudy
+22.99,38,Haze,Cloudy
